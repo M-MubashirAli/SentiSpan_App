@@ -28,7 +28,7 @@ A cross-platform Flutter mobile app for monitoring real-time infrastructure and 
 ## Run Locally
 
 ```bash
-git clone [https://github.com/YOUR_USERNAME/SentiSpan_App.git](https://github.com/M-MubashirAli/SentiSpan_App.git)
+git clone [https://github.com/M-MubashirAli/SentiSpan_App.git](https://github.com/M-MubashirAli/SentiSpan_App.git)
 cd SentiSpan_App
 flutter pub get
 flutter run
