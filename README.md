@@ -25,6 +25,15 @@ A cross-platform Flutter mobile app for monitoring real-time infrastructure and 
 
 ---
 
+<p align="center">
+  <img src="screenshots/img1.jpg" width="220" alt="Houston Risk Index" />
+  <img src="screenshots/img2.jpg" width="220" alt="Houston Risk Index" />
+  <img src="screenshots/img3.jpg" width="220" alt="Houston Risk Index" />
+  <img src="screenshots/img4.jpg" width="220" alt="Houston Risk Index" />
+  <img src="screenshots/img5.jpg" width="220" alt="Houston Risk Index" />
+  
+</p>
+
 ## Run Locally
 
 ```bash
